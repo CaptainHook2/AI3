@@ -1,0 +1,633 @@
+﻿l_english:
+
+### Rebel Alliance 
+
+# Rebel Alliance Tradition
+ tradition_rebel_alliance: "Rebel Alliance"
+ tradition_rebel_alliance_desc: "Attempts to work within the fraudulent democratic system of the New Order have failed. It is time to consider alternatives."
+
+ tr_rebel_alliance_adopt: "Rebel Alliance Traditions"
+#  tr_rebel_alliance_adopt_desc: "$tradition_rebel_alliance_desc$\n\n$tr_rebel_alliance_adopt_effect$\n\n$tr_rebel_alliance_finish_effect$"
+ tr_rebel_alliance_adopt_effect: "§E$TRADITIONS_ADOPT$:§!\n§Y$MOD_COUNTRY_DIPLOMACY_INFLUENCE_COST$§! reduced by §G50%§! and §Y$MOD_POP_GROWTH_FROM_IMMIGRATION$§! increased by §G+10%§! and unlocks the Rebel Alliance event chain."
+
+ tr_rebel_alliance_makeshift_armadas: "Makeshift Armadas"
+ tr_rebel_alliance_makeshift_armadas_delayed: "Though we lack the industrial might of our foes, our ability to unite disparate causes gives us access to a makeshift fleet that is as massive--albeit secondhand--as it is diverse."
+#  tr_rebel_alliance_makeshift_armadas_desc: "§Y$MOD_COUNTRY_NAVAL_CAP_MULT$§! increased by §G15%§! and §Y$MOD_COUNTRY_COMMAND_LIMIT_ADD$§! increased by §G+30§!."
+
+ tr_rebel_alliance_solidarity: "Rebel Solidarity"
+ tr_rebel_alliance_solidarity_delayed: "Only a select few are willing to take up arms and directly oppose the Empire, but there are countless more that sympathize with our cause and loathe the Empire. While the Rebellion always needs soldiers, it will never turn down other forms of help."
+ #tr_rebel_alliance_solidarity_desc: "§Y$MOD_COUNTRY_ENVOYS_ADD$§! are increased by §G1§!\n§YUnlocks Edict:§! Rebel Sympathy Campaign"
+ tr_rebel_alliance_solidarity_tooltip: "§Y$MOD_COUNTRY_ENVOYS_ADD$§! are increased by §G1§!\n§YUnlocks Edict:§! ['edict:edict_rebel_influence_campaign']"
+
+ tr_rebel_alliance_connections: "Rebel Connections"
+ tr_rebel_alliance_connections_delayed: "The fires of liberty can never be extinguished. Throughout the Galaxy, free beings are casting off their chains and refusing the Empire's shackles. As our network grows, so too will our opportunities to secure new footholds on Imperial worlds."
+ tr_rebel_alliance_connections_desc: "All our planets increase §YBuild Speed§! by §G+10%§! and allows us to build §YRebel Outposts§! on other worlds. This tradition makes your empire function similar to a megacorp and also removes all foreign branch offices from your territory." #needs to be rewritten more eloquently - bosmer
+
+ tr_rebel_alliance_recruit_cause: "Recruit for the Cause"
+ tr_rebel_alliance_recruit_cause_delayed: "Every day, more free beings flock to our cause. Many will be sent to the front lines, but even more will serve in the rear echelons, supervising logistics and defending liberated territory."
+#  tr_rebel_alliance_recruit_cause_desc: "§YBase Trade Protection§! for Trade Routes increased by §G2.5§! and §Y$MOD_LEADER_SKILL_LEVELS$§! increased by §Y1§!."
+
+ tr_rebel_alliance_shared_supplylines: "Shared Supply Lines"
+ tr_rebel_alliance_shared_supplylines_delayed: "With a growing Alliance comes a growing reliance on others, shared Supply Lines help our internal cohesion."
+#tr_rebel_alliance_shared_supplylines_desc: "£electronics£ §Y$electronics$§! increased by §G5%§! from £job£ Jobs and £ammunition£ §Y$ammunition$§! increased by §G5%§! from £job£ Jobs" - Effect not needed
+
+ tr_rebel_alliance_finish: "Rebel Alliance Traditions Finished"
+ tr_rebel_alliance_finish_effect: "§E$TRADITIONS_FINISH$:§!\nAdopting all $tr_rebel_alliance_adopt$ will increase our §Y$MOD_COUNTRY_TRUST_CAP_ADD$§! by §G+50§! and our §Y$MOD_COUNTRY_TRUST_GROWTH$§! by §G+33%§!."
+
+# Rebel Mobility Tradition
+ tradition_rebel_mobility: "Mobility"
+ tradition_rebel_mobility_desc: "Mobility is key to the projection of power, and also to the evasion of others' projected power."
+
+ tr_rebel_mobility_adopt: "Mobility Traditions"
+#  tr_rebel_mobility_adopt_desc: "$tr_rebel_mobility_adopt_effect$"
+ tr_rebel_mobility_adopt_effect: "§E$TRADITIONS_ADOPT$:§!\n§Y$MOD_PLANET_COLONY_DEVELOPMENT_SPEED_MULT$§! increased by §G+25%§!."
+
+ tr_rebel_mobility_secret_hq: "Need for Secrecy"
+ tr_rebel_mobility_secret_hq_delayed: "Our foes cannot destroy what they cannot see. While technology can help us evade detection, there is no substitute for instilling the need for secrecy into the rank and file. Improved operational security will in turn make it easier to establish footholds and colonies in enemy territory."
+#  tr_rebel_mobility_secret_hq_desc: "§Y$mod_ship_colonizer_cost_mult$§! decreased by §G-25%§! and §Y$MOD_COUNTRY_STARBASE_CAPACITY_ADD$§! increased by §G2§!"
+
+ tr_rebel_mobility_naturally_adaptable: "Naturally Adaptable"
+ tr_rebel_mobility_naturally_adaptable_delayed: "There is no hardship our people will not endure in order to see justice done."
+#  tr_rebel_mobility_naturally_adaptable_desc: "§Y$MOD_POP_ENVIRONMENT_TOLERANCE$§! increased by §G+5%§! and increases our §Y$MOD_PLANET_MAX_DISTRICTS_ADD$§! by §Y1§!."
+
+ tr_rebel_mobility_intelligence: "Rebel Intelligence"
+#  tr_rebel_mobility_rebel_intelligence_desc: "§Y$MOD_SHIP_SENSOR_RANGE_ADD$§! increased by §Y1§! and §Y$MOD_COUNTRY_ADMIN_CAP_ADD$§! increased by §G20§!."
+ tr_rebel_mobility_intelligence_delayed: "Charged with both counterintelligence and spying, Alliance Intelligence officers ferret our enemy movements while concealing our own."
+
+ tr_rebel_mobility_pocket_resistance: "Pocket Resistance"
+ tr_rebel_mobility_pocket_resistance_delayed: "Small Pockets of Resistance spread throughout the Galaxy."
+#  tr_rebel_mobility_pocket_resistance_desc: "+1 Decryption and +1 Encryption"
+
+
+ tr_rebel_mobility_fleet_based_hq: "Fleet Based Headquarters"
+ tr_rebel_mobility_fleet_based_hq_delayed: "Moving our naval headquarters onto the fleets will greatly simplify the chain of command, allowing us to field larger fleets and coordinate more complex maneuvers."
+#  tr_rebel_mobility_fleet_based_hq_desc: "§Y$MOD_COUNTRY_STARBASE_INFLUENCE_COST_MULT$§! reduced by §G-10%§! and §Y$MOD_COUNTRY_COMMAND_LIMIT_ADD$§! increased by §G20§!."
+
+ tr_rebel_mobility_finish: "Rebel Mobility Tradition Finished"
+#  tr_rebel_mobility_finish_desc: "Adopting all $tradition_rebel_mobility$ reduces our §Y$MOD_EMPIRE_SIZE_PENALTY_MULT$§! by §G10%§!."
+ tr_rebel_mobility_finish_effect: "Small and constantly changing locations, allowed the rebel alliance to survive so far."
+
+# Rebel Mon Calamari Tradition
+ tradition_rebel_mon_cala: "Mon Cal Design"
+ tradition_rebel_mon_cala_desc: "Woe to any who wake the sleeping Mon Cal leviathan."
+
+ tr_rebel_mon_cala_adopt: "Mon Cala Design Traditions"
+#  tr_rebel_mon_cala_adopt_desc: "$tradition_rebel_mon_cala_desc$\n\n$tr_rebel_mon_cala_adopt_effect$\n\n$tr_rebel_mon_cala_finished_effect$"
+ tr_rebel_mon_cala_adopt_effect: "§E$TRADITIONS_ADOPT$:§!\nWill decrease our §Y$MOD_STARBASE_SHIPYARD_BUILD_COST_MULT$§! by §G-10%§! and decrease our §Y$mod_planet_buildings_cost_mult$§! by §G-10%§!."
+
+ tr_rebel_mon_cala_defenses: "Mon Calamari Shipyards"
+ tr_rebel_mon_cala_defenses_delayed: "Over four thousand years old by the time of the Galactic Civil War, the shipyards were renowned for their elegant, streamlined ship designs, characterised by bespoke production, unique engineering, and a sculpted, organic hullform."
+#  tr_rebel_mon_cala_defenses_desc: "Unlocks special §YShip Architecture§!,\n§Y$MOD_STARBASE_SHIPYARD_BUILD_SPEED_MULT$§! and §Y$MOD_PLANET_BUILDING_BUILD_SPEED_MULT$§! increased by §G10%§!."
+
+ tr_rebel_mon_cala_engineers: "Mon Calamari Ship Technicians"
+ tr_rebel_mon_cala_engineers_delayed: "Like the great Skra'akan predator that calls the furthest depths of Mon Calamari's oceans home, the Mon Cal people are slow to anger but fearsome when roused."
+#  tr_rebel_mon_cala_engineers_desc: "§Y$mod_ships_upkeep_mult$§! reduced by §G-5%§! and increases §Y$MOD_SHIP_SHIELD_MULT$§! by §G10%§!."
+
+ tr_rebel_mon_cala_scraps: "Scavenge for Scraps"
+ tr_rebel_mon_cala_scraps_delayed: "While Mon Calamari is a resource-poor planet, this handicap has only made the Mon Calamari exceptionally proficient at wringing every last drop of productivity out of their mines and factories."
+#  tr_rebel_mon_cala_scraps_desc: "£electronics£ §Y$mod_country_electronics_produces_mult$§! increased by §G5%§! and £alloys£ §Y$mod_country_alloys_produces_mult$§! increased by §G5%§!."
+
+ tr_rebel_mon_cala_converted: "Converted City Ships"
+ tr_rebel_mon_cala_converted_delayed: "Though their graceful sloping lines recall the peaceful cruises that they were originally designed for, Mon Calamari cruisers have adapted easily to war."
+#  tr_rebel_mon_cala_converted_desc: "Decrease §YBuild Cost§! for all §YStar Cruiser Size§! ships by §G-10%§!."
+
+ tr_rebel_mon_cala_shields: "Redundant Shield Generators"
+#  tr_rebel_mon_cala_shields_desc: "§YShield Regen§! increased by §G1%§!"
+ tr_rebel_mon_cala_shields_delayed: "Mon Calamari Designs were known for redundant shield generators, the quantity of shield generators allowed for faster energy replenishment."
+
+ tr_rebel_mon_cala_finished: "Mon Cal Design Traditions Finished"
+ tr_rebel_mon_cala_finished_effect: "§E$TRADITIONS_FINISH$:§!\nAdopting all $tr_rebel_mon_cala_adopt$ increases §Y$mod_planet_jobs_consumer_goods_produces_mult$§! by §G10%§!."
+
+### Galactic Empire
+
+# Empire Moff Council Tradition
+ tradition_empire_moff_council: "Moff Council"
+ tradition_empire_moff_council_desc: "Charged with governing vast territories, Imperial Moffs must balance competing military, economic and political interests while executing the Emperor's will."
+
+ tr_empire_moff_council_adopt: "Moff Council Traditions"
+#  tr_empire_moff_council_adopt_desc: "$tradition_empire_moff_council_desc$\n\n$tr_empire_moff_council_adopt_effect$\n\n$tr_empire_moff_council_finish_effect$"
+ tr_empire_moff_council_adopt_effect: "§E$TRADITIONS_ADOPT$:§!\n£blocker£ §Y$MOD_PLANET_CLEAR_BLOCKER_COST_MULT$§! reduced by §G33%§! and unlocks special §YImperial Sector§! vassals."
+
+ tr_empire_moff_council_sector: "Sector Moffs"
+ tr_empire_moff_council_sector_delayed: "The continuing empowerment of the Moffs and the ongoing disenfranchisement of the Imperial Senate has created new opportunities for the ambitious and well-connected."
+#  tr_empire_moff_council_sector_desc: "§Y$MOD_LEADER_OFFICIAL_SKILL_LEVELS$§! increased by §Y2§!."
+
+ tr_empire_moff_council_grand: "Grand Moffs"
+ tr_empire_moff_council_grand_delayed: "With the dissolution of the Imperial Senate and the last remnants of the Old Republic swept away, none can deny or resist the influence of the Moffs."
+#  tr_empire_moff_council_grand_desc: "§Y$MOD_LEADER_RULER_SKILL_LEVELS$§! increased by §Y2§!."
+
+ tr_empire_moff_council_imperial_assimilation: "Imperial Assimilation"
+ tr_empire_moff_council_imperial_assimilation_delayed: "Accepting Imperial norms has many advantages, including tighter integration into the galactic economy, access to Imperial technology, and protection from pirates and raiders. Only a fool would consider resisting. Only traitors do."
+#  tr_empire_moff_council_imperial_assimilation_desc: "Will increase our §Y$MOD_COUNTRY_SUBJECT_TRUST_CAP_ADD$§! by §G+50§!"
+
+ tr_empire_moff_council_imperialization: "Imperialization"
+ tr_empire_moff_council_imperialization_delayed: "Knitting the fleets of the Galaxy's various petty fiefdoms, satrapies, technocracies, and republics into a single unified Imperial force isn't easy. But the results speak for themselves."
+#  tr_empire_moff_council_imperialization_desc: "Every §Y$SUBJECT_vassal$§! increases your §Y$NAVY_SIZE_TITLE$§! by an amount equal to §G+33%§! of theirs."
+
+ tr_empire_moff_council_bleed_them_dry: "Bleed Them Dry"
+ tr_empire_moff_council_bleed_them_dry_delayed: "All hyperlanes lead to Coruscant and the Imperial Palace. The Empire takes whatever it needs to ensure the peace, freedom, justice, and security of the galaxy."
+#  tr_empire_moff_council_bleed_them_dry_desc: "Every §Y$SUBJECT_vassal$§! increases their §Ytribute§! by §G+25%§!."
+
+ tr_empire_moff_council_finish: "Moff Council Traditions Finished"
+ tr_empire_moff_council_finish_effect: "§E$TRADITIONS_FINISH$:§!\nAdopting all $tr_empire_moff_council_adopt$ will mean that technology is shared between us and our subjects. For a technology that only one party has researched already, the other party will receive a §G+30%§! §Y$MOD_COUNTRY_ALL_TECH_RESEARCH_SPEED$§! bonus."
+
+# Empire COMPNOR Tradition
+ tradition_empire_compnor: "COMPNOR"
+ tradition_empire_compnor_desc: "The Commission for the Preservation of the New Order (COMPNOR) is the government agency responsible for the promotion of the New Order the ideology underpinning the Galactic Empire."
+
+ tr_empire_compnor_adopt: "COMPNOR Traditions"
+ tr_empire_compnor_adopt_desc: "§YMax Rivals§! §G+1§!\n§YUnlocks Edict:§! Imperial Order Campaign"
+ #tr_empire_compnor_adopt_effect: "§E$TRADITIONS_ADOPT$§!Increases the number of §YMax Rivals§! by §G1§!\n§YUnlocks Edict:§! ['edict:empire_influence_campaign']."
+ tr_empire_compnor_adopt.tooltip: "Increases the number of §YMax Rivals§! by §G1§!\n§YUnlocks Edict:§! ['edict:edict_empire_influence_campaign']."
+
+ tr_empire_compnor_enforcement: "Imperial Enforcement"
+ tr_empire_compnor_enforcement_delayed: "The clenched fist of the Empire is all that separates civilization from chaos. The Imperial Navy must maintain its strength if the Emperor's dream is to survive."
+#  tr_empire_compnor_enforcement_desc: "§Y$MOD_COUNTRY_NAVAL_CAP_MULT$§! increased by §G10%§! and §Y$MOD_COUNTRY_COMMAND_LIMIT_ADD$§! increased by §G+30§!."
+
+ tr_empire_compnor_coalition_progress: "Coalition for Progress"
+ tr_empire_compnor_coalition_progress_delayed: "\"First we show people the face of chaos. The pirates, the raiders, the mobsters and the monsters... some are real, but most we invent--anything to make the dumb natives beg for a garrison to save them\" - Pitina Mar-Mas Voor, Chairwoman of the Coalition for Progress."
+#  tr_empire_compnor_coalition_progress_desc: "Increases £influence£ §Y$mod_rivalries_influence_produces_mult$§! by §G25%§! and our §Y$MOD_COUNTRY_TRUST_GROWTH$§! by §G+33%§!."
+
+ tr_empire_compnor_internal_ubiqtorate: "Ubiqtorate"
+ tr_empire_compnor_internal_ubiqtorate_delayed: "Placing our intelligence and diplomatic corps under the control of the Ubiqtorate will create a government apparatus that is greater than the sum of its parts."
+#  tr_empire_compnor_internal_ubiqtorate_desc: "§Y$MOD_COUNTRY_ENVOYS_ADD$§! are increased by §G1§!."
+
+ tr_empire_compnor_frontier_initiative: "Imperial Frontier Initiative"
+ tr_empire_compnor_frontier_initiative_delayed: "No centimeter of land is to be left unworked if it could be of use to the Empire."
+#  tr_empire_compnor_frontier_initiative_desc: "All our planets gain §Y1 Free Building Slot§!."
+
+ tr_empire_compnor_security_bureau: "Imperial Security Bureau"
+ tr_empire_compnor_security_bureau_delayed: "Pirates, rebels, gangsters, and monsters - many things go bump in the endless night of space. The men and women of the Imperial Security Bureau are the ones who bump back."
+#  tr_empire_compnor_security_bureau_desc: "§YBase Trade Protection§! for Trade Routes increased by §G5§!."
+
+ tr_empire_compnor_finish: "COMPNOR Traditions Finished"
+ tr_empire_compnor_finish_effect: "§E$TRADITIONS_FINISH$§!Adopting all $tr_empire_compnor_adopt$ will increase our £influence£ §Y$mod_country_influence_produces_add$§! by §Y1§!."
+
+ tradition_empire_research: "Research"
+ tradition_empire_research_desc: "The Imperial military relies on ever-advancing technology to maintain its edge in firepower and its numerical superiority."
+ tr_empire_research_adopt: "Imperial Research Traditions"
+#  tr_empire_research_adopt_desc: "$tradition_empire_research_desc$\n\n$tr_empire_research_adopt_effect$\n\n$tr_empire_research_finish_effect$"
+ tr_empire_research_adopt_effect: "§E$TRADITIONS_ADOPT$§! §Y$MOD_SHIP_ANOMALY_RESEARCH_SPEED$§! increased by §G+20%§!."
+
+ tr_empire_research_military: "Imperial Military Research"
+ tr_empire_research_military_delayed: "What brought us victory in the Clone Wars is not guaranteed to bring us victory today. Our generals and admirals need the latest in military technology."
+#  tr_empire_research_military_desc: "§Y$MOD_ARMY_DAMAGE_MULT$§! increased by §G5%§! and §Y$MOD_ARMY_UPKEEP_MULT$§! reduced by §G-10%§!."
+
+ tr_empire_research_projects: "Imperial Science Bureau"
+ tr_empire_research_projects_delayed: "Few civilizations have the resources and technological wherewithal necessary to pursue truly groundbreaking projects. Fortunately, we are one of them."
+#  tr_empire_research_projects_desc: "§Y$MOD_COUNTRY_NUM_TECH_ALTERNATIVES_ADD$§! increased by §Y1§! and §Y$MOD_LEADER_SCIENTIST_SKILL_LEVELS$§! increased by §Y2§!."
+
+ tr_empire_research_academy: "Tarkin Initiative"
+ tr_empire_research_academy_delayed: "The Emperor has approved the creation of a secret think tank within the Imperial Military Department of Advanced Weapons Research. This organization will house our brightest minds and put them to work on projects vital to the Empire's security."
+#  tr_empire_research_academy_desc: "§Y$MOD_LEADER_SPECIES_EXP_GAIN$§! increased by §G+25%§! and §Y$MOD_LEADER_SKILL_LEVELS$§! increased by §Y1§!."
+
+ tr_empire_research_conviction: "Imperial Conviction"
+ tr_empire_research_conviction_delayed: "The galaxy's brightest minds will tolerate much--including deprivation, censorship, and isolation--for the chance to be this close to scientific greatness."
+#  tr_empire_research_conviction_desc: "£pop£ Pops working with §YResearch§! have their §YUpkeep§! reduced by §G20%§!."
+
+ tr_empire_research_firepower: "Overwhelming Firepower"
+ tr_empire_research_firepower_delayed: "Military might won the Clone Wars, and only continued advances in military might will keep the peace."
+#  tr_empire_research_firepower_desc: "Unlocks special §YShip Architecture§!,\n§Y$MOD_STARBASE_SHIPYARD_BUILD_SPEED_MULT$§! and §Y$MOD_PLANET_BUILDING_BUILD_SPEED_MULT$§! increased by §G15%§!."
+
+ tr_empire_research_finish: "Imperial Research Traditions Finished"
+ tr_empire_research_finish_effect: "§E$TRADITIONS_FINISH$§!Adopting all $tr_empire_research_adopt$ increases our §Y$MOD_COUNTRY_ALL_TECH_RESEARCH_SPEED$§! by §G+5%§!."
+
+ tradition_holdouts: "Holdouts"
+ tradition_holdouts_desc: "Our war is far from over. We will fight for our cause, down to the last droid."
+ tr_holdouts_adopt: "Separatist Holdout Traditions"
+ #tr_holdouts_adopt_effect: "Unlocks Agenda: §Y$agenda_swnd_cis_holdouts$§!.\n "
+ #tr_holdouts_adopt_desc: ""
+
+ tr_holdouts_1: "New Leadership"
+ #tr_holdouts_1_desc:0 "REPLACE_ME"
+ tr_holdouts_1_delayed: "Without the Separatist Council, we must find new leadership to guide us."
+
+ tr_holdouts_2: "Outside Assistance"
+ #tr_holdouts_2_desc:0 "REPLACE_ME"
+ tr_holdouts_2_delayed: "There are still many who sympahtize with the Separatist cause. Perhaps its time to let them take charge."
+
+ tr_holdouts_3: "Surplus Garrison"
+ #tr_holdouts_3_desc:0 "REPLACE_ME"
+ tr_holdouts_3_delayed: "We will make do with what we have."
+
+ tr_holdouts_4: "Restored Shipyards"
+ #tr_holdouts_4_desc:0 "REPLACE_ME"
+ tr_holdouts_4_delayed: "Our fleets will be restored to their former glory to preserve our independence."
+
+ tr_holdouts_5: "Improved Droid Schematics"
+ #tr_holdouts_5_desc:0 "REPLACE_ME"
+ tr_holdouts_5_delayed: "New droid designs will improve upon existing models with greater firepower and durability."
+
+ tr_holdouts_finished: "Holdouts Traditions Finished"
+ tr_holdouts_finished_desc: "\nUnlocks §Y$tech_synthetic_leaders$§! and $edict_tactical_droid_search_campaign$ campaign.\nAscension Perks Unlocked: §G+1§!"
+ #tr_holdouts_finished_effect: "§E$TRADITIONS_FINISH$§!Adopting all $tr_holdouts_adopt$ $MOD_EMPIRE_SIZE_POPS_MULT$ §G-5%§! $mod_country_commander_cap_add$ §G+1§!\n Unlocks §Y$tech_synthetic_leaders$§! and $edict_tactical_droid_search_campaign$ campaign.\nAscension Perks Unlocked: §G+1§!"
+
+ # Bountyhunter Tradition
+ tradition_mando_bountyhunter: "Bounty Hunter"
+ tradition_mando_bountyhunter_desc: "They can bring you in warm... or they can bring you in cold."
+
+ tr_mando_bountyhunter_adopt: "Bounty Hunter Traditions"
+ tr_mando_bountyhunter_adopt_desc: "§YMax Envoys§! §G+1§!"
+ tr_mando_bountyhunter_adopt_effect: "§E$TRADITIONS_ADOPT$§!Increases the number of §YMax Envoys§! by §G1§!"
+
+ tr_mando_bountyhunter_finish: "Bounty Hunter Traditions Finished"
+ tr_mando_bountyhunter_finish_desc: "Unlocks §Y$op_cat_bountyhunter$§! Operations.\nAscension Perks Unlocked: §G+1§!"
+ tr_mando_bountyhunter_finish_effect: "§E$TRADITIONS_FINISH$§!Adopting all $tr_mando_bountyhunter_adopt$ Unlocks §Y$op_cat_bountyhunter$§! Operations.\nAscension Perks Unlocked: §G+1§!"
+ 
+ tr_mando_bountyhunter_1: "Information Gathering"
+ tr_mando_bountyhunter_1_delayed: "Learning about your target is mandatory and can lead to a succesful capture."
+
+ tr_mando_bountyhunter_2: "Shadow Tailing"
+ tr_mando_bountyhunter_2_delayed: "Follow their every movement. Homing beacons, dataspikes, and informants all have their roles to play."
+
+ tr_mando_bountyhunter_3: "Interrogation"
+ tr_mando_bountyhunter_3_delayed: "Getting information with just looking intimidating is a skill not many have. If not, pain is also a possibility."
+
+ tr_mando_bountyhunter_4: "Trophy Collection"
+ tr_mando_bountyhunter_4_delayed: "Sometimes a vast trophy collection is all that is needed. Only a fool would oppose a bounty hunter with a cargo hold full of bounties."
+
+ tr_mando_bountyhunter_5: "The Hunt"
+ tr_mando_bountyhunter_5_delayed: "Dead or alive, you're coming with me."
+
+ # Children of the Watch Tradition
+ tradition_mando_children_watch: "This is the Way"
+ tradition_mando_children_watch_desc: "When one chooses to walk the Way of the Mandalore, you are both hunter and prey."
+ 
+ tr_mando_children_watch_adopt: "This is the Way Traditions"
+ tr_mando_children_watch_adopt_desc: "§YHabitability§! increased by §G+10%§!"
+ tr_mando_children_watch_adopt_effect: "§E$TRADITIONS_ADOPT$§!Increases the §YPlanet Habitability§! by §G10%§!"
+ 
+ tr_mando_children_watch_finish: "This is the Way Traditions Finished"
+ 
+ tr_mando_children_watch_1: "Heritage"
+ tr_mando_children_watch_1_delayed: "Mandalorians where once proud and honorable warriors. Feared and respecting throughout the galaxy."
+
+ tr_mando_children_watch_2: "Creed"
+ tr_mando_children_watch_2_delayed: "The Mandalorian Creed is a code followed by the Mandalorians. It consists of several rules and is the definition of what it means to be a true Mandalorian."
+
+ tr_mando_children_watch_3: "Foundling"
+ tr_mando_children_watch_3_delayed: "The creed states that when a child is orphaned and found by a Mandalorian, they are a foundling and under the protection of the Mandalorian who found them."
+
+ tr_mando_children_watch_4: "Covert"
+ tr_mando_children_watch_4_delayed: "Shunned by the current Mandalorian society, the Children of the Watch cloistered themselves on Concordia."
+ 
+ tr_mando_children_watch_5: "Returning"
+ tr_mando_children_watch_5_delayed: "Foundlings are either returned to their kind or taken in and raised as fellow Mandalorians, protected by whom they where found."
+ 
+ # Mandalmotors Tradition
+ tradition_mando_mandalmotors: "MandalMotors"
+ tradition_mando_mandalmotors_desc: "Backbone of Mandalores economy, producing a wide range of vehicles from tanks to starships and weapons."
+
+ tr_mando_mandalmotors_adopt: "MandalMotors Traditions"
+ 
+ tr_mando_mandalmotors_finish: "MandalMotors Traditions Finished"
+ 
+ tr_mando_mandalmotors_1: "Mandal Designs"
+ tr_mando_mandalmotors_1_delayed: "With a martial heritage stretching back beyond even the formation of the Old Republic, Mandalorians are famed for their single-minded focus on combat effectiveness."
+
+ tr_mando_mandalmotors_2: "Heavy Ordnance"
+ tr_mando_mandalmotors_2_delayed: "Many think they can outsmart Mandalorians. Perhaps, but we have yet to meet any who can outsmart a baradium warhead."
+ 
+ tr_mando_mandalmotors_3: "Headquarters"
+ tr_mando_mandalmotors_3_delayed: "Heart of MandalMotors and where deadly designs are made even more deadly."
+
+ tr_mando_mandalmotors_4: "Field Tested"
+ tr_mando_mandalmotors_4_delayed: "Training drills can only do so much. The frontlines is the ideal place to test our weapons."
+
+ tr_mando_mandalmotors_5: "Improved Mass Drivers"
+ tr_mando_mandalmotors_5_delayed: "The engineers at MandalMotors have improved the damage of our mass drivers. With an increased rate of fire, our weapons will be the bane of enemy fleets."
+
+ # Crusade Tradition
+ tradition_mando_crusade: "Crusade"
+ tradition_mando_crusade_desc: "Not since the Old Republic has the galaxy trembled before the might of our Mand'alor. We will change that."
+ 
+ tr_mando_crusade_adopt: "Crusade Traditions"
+ 
+ tr_mando_crusade_finish: "Crusade Traditions Finished"
+
+ tr_mando_crusade_1: "New Recruits"
+ tr_mando_crusade_1_delayed: "Our numbers swell as we gather recruits from across the clans and conquered worlds."
+
+ tr_mando_crusade_2: "Preparations"
+ tr_mando_crusade_2_delayed: "The planning has to be as exact and precise as each of our strikes."
+
+ tr_mando_crusade_3: "War Games"
+ tr_mando_crusade_3_delayed: "Simulated skirmishes and battles help prepare our forces for the coming crusade."
+
+ tr_mando_crusade_4: "Reaching to the Stars"
+ tr_mando_crusade_4_delayed: "Kote! Darasuum kote! Jorso'ran kando a tome."
+
+ tr_mando_crusade_5: "Force Projection"
+ tr_mando_crusade_5_delayed: "Sa kyr'am nau tracyn kad, Vode an!"
+
+ # Book of Boba Tradition
+ tradition_mando_book_boba: "Fett Gotra"
+ tradition_mando_book_boba_desc: "We are smarter then them, it is time we took our shot."
+ 
+ tr_mando_book_boba_adopt: "Fett Gotra Traditions"
+
+ tr_mando_book_boba_finish: "Fett Gotra Traditions Finished"
+ 
+ tr_mando_book_boba_1: "What Is Yours"
+ tr_mando_book_boba_1_delayed: "Taking back first what was once yours."
+
+ tr_mando_book_boba_2: "Muscle"
+ tr_mando_book_boba_2_delayed: "You can only get so far without a tribe."
+ 
+ tr_mando_book_boba_3: "Negotiations"
+ tr_mando_book_boba_3_delayed: "Jabba had many vassals. We've got a lot of ground to cover if we are to keep his empire intact."
+
+ tr_mando_book_boba_4: "Daimyo"
+ tr_mando_book_boba_4_delayed: "Jabba ruled with fear. I intend to rule with respect."
+
+ tr_mando_book_boba_5: "Criminal Underworld"
+ tr_mando_book_boba_5_delayed: "You all accrued wealth and riches under Jabba the Hutt. You can again, if you listen to Boba Fett."
+ 
+
+ ################################################################
+ # ESPOS
+ # 5 July 2026 - Retooled locs based on reworked tree - Bosmer; original by Guthixian
+ ################################################################
+
+ tradition_espos: "Security Police"
+ tradition_espos_desc: "Our assets will be protected by a wall of riot guns, Merr-Sonn stun batons and transparisteel riot shields."
+ tr_espos_adopt: "Security Police Traditions"
+ tr_espos_finish: "Security Police Traditions Finished"
+ tr_espos_finish_desc: "We will be able to construct §YBattle Droids§! with blueprints purchased from §BBaktoid Combat Automata§!."
+
+ tr_espos_1: "Corporate Backing"
+ tr_espos_1_delayed: "The Tagge Corporation, Preox-Morlana, and every other corporate entity in between finances the Espos."
+
+ tr_espos_2: "Union Busting"
+ tr_espos_2_delayed: "The mere thought of organizing workers is enough to earn a trip to Star's End."
+
+ tr_espos_3: "Kickbacks"
+ tr_espos_3_delayed: "Through order we increase our profit margins."
+
+ tr_espos_4: "Ground Forces"
+ tr_espos_4_delayed: "They are the law."
+
+ tr_espos_5: "Detention Taskforce"
+ tr_espos_5_delayed: "Those who cannot change their ways need a place of their own."
+
+#  edict_contact_CIS: "Operation Overcast"
+#  edict_contact_CIS_: "With the end of the Clone Wars comes a vast pool of underexploited human resources from the §BConfederacy of Independent Systems§!; commanders, scientists and officials who happened to end up on the wrong side of history. \nWe should seek to track down, rehabilitate and employ them."
+
+#17 April 2026
+ # Killik Hivemind Tree (Adapted from LOTOR by Bosmer)
+ tradition_killik_hivemind: "Hivemind"
+ tradition_killik_hivemind_desc: "We act as one, we speak as one."
+ tr_killik_hivemind_adopt: "Joiner Culture"
+ tr_killik_hivemind_finish: "Queens of the Hive"
+ 
+ tr_killik_hivemind_1: "Loyalty to the Hive"
+ tr_killik_hivemind_1_delayed: "Every Killik must remain loyal to the hive."
+ tr_killik_hivemind_2: "Tools of the Celestials"
+ tr_killik_hivemind_2_delayed: "The Celestials exploited the Kind, leading us to build a great many things across the galaxy."
+ tr_killik_hivemind_3: "A new Generation"
+ tr_killik_hivemind_3_delayed: "Our queens' provide us with more drones."
+ tr_killik_hivemind_4: "Protectors of the Nest"
+ tr_killik_hivemind_4_delayed: "The Kind protects our own."
+ tr_killik_hivemind_5: "Hivemind Communications"
+ tr_killik_hivemind_5_delayed: "Clacking of mandibles, stridulation, and antennae curling may seem inconsequential to outsiders but carry multiple messages to the Kind."
+
+# Corporate Mandate (Adapted from LOTOR by Bosmer)
+ tradition_corporate_mandate: "Corporate Mandate"
+ tradition_corporate_mandate_desc: "Executive authority, vertical integration, and profit-law governance projected across a vast, multiworld market."
+
+ tr_corporate_mandate_adopt: "Trade Leverage"
+ tr_corporate_mandate_1: "Research and Development"
+ tr_corporate_mandate_1_delayed: "Prototypes, blueprints, and proposals from various departments come together."
+
+ tr_corporate_mandate_2: "Main Production"
+ tr_corporate_mandate_2_delayed: "Our workers ensure that quality shines from assembly lines to the marketplace."
+
+ tr_corporate_mandate_3: "Security Directorate"
+ tr_corporate_mandate_3_delayed: "Private security, auditors, and compliance droids guard assets and lanes; crime dips, leaks dry up, and risk premiums fall across the portfolio."
+ tr_corporate_mandate_4: "Galactic Distribution Grid"
+ tr_corporate_mandate_4_delayed: "Galaxy-spanning warehouses and hyperlane hubs sync inventories; storage expands, transit speeds up, and every branch hits quotas ahead of schedule."
+ tr_corporate_mandate_5: "Boardroom Statecraft"
+ tr_corporate_mandate_5_delayed: "A fortified corporate HQ entwines board and senate; influence buys access, agendas move faster, and policy lands exactly where profits point."
+ tr_corporate_mandate_finish: "Corporate Subsidies"
+ tr_corporate_mandate_finish_tooltip: "§HUnlocks Decision:§! $decision_corporate_subsidies$"
+
+ # Sentient Property (Adapted from LOTOR by Bosmer) 25 June 2026
+ tradition_sentient_property: "Slave Trade"
+ tradition_sentient_property_desc: "The weak shall serve the strong."
+ tr_sentient_property_adopt: "Slave Trade"
+ tr_sentient_property_1: "Indentured Beings"
+ tr_sentient_property_1_delayed: "Carefully worded contracts can ensure our new assets are bound to their word as long as we see fit."
+ tr_sentient_property_1.tooltip: "§HUnlocks Edicts:§! ['edict:swnd_sp_slave_reinforcements']\n§HUnlocks Edicts:§! ['edict:swnd_sp_illegal_testing']"
+ tr_sentient_property_2: "Specialized Slaving Guilds"
+ tr_sentient_property_2_delayed: "Slavers are the key to our unbridled growth."
+ tr_sentient_property_3: "Harsh Rules"
+ tr_sentient_property_3_delayed: "It costs us nothing to replace a few unruly slaves."
+ tr_sentient_property_3.tooltip: "§HUnlocks Edicts:§! ['edict:swnd_sp_efficient_management']"
+ tr_sentient_property_4: "Slavery driven Infrastructure"
+ tr_sentient_property_4_delayed: "Lesser species have their role to play in our empire."
+ tr_sentient_property_4.tooltip: "§HImproves Building:§! ['building:building_slave_processing']\n§G+2§! £stability£ §Y$MOD_PLANET_STABILITY_ADD$§!"
+ tr_sentient_property_5: "Galaxy-wide Slave Trade"
+ tr_sentient_property_5_delayed: "From the Deep Core to the fringes of Wild Space, the galaxy is ripe for harvesting."
+ tr_sentient_property_5.tooltip: "§HAcquire:§! §G300§! £pop_cat_slave£ §H$pop_cat_slave_plural$§! of an existing Species.\n\n§HHutt Cartel:§! $tr_sentient_property_5.tooltip_hutt$\n\n§HTrandoshan Tribes:§! $tr_sentient_property_5.tooltip_trandoshan$\n\n§HZygerrian Slave State:§! $tr_sentient_property_5.tooltip_zygerrian$"
+ tr_sentient_property_5.tooltip_trandoshan: "Acquire §G400§! £pop_cat_slave£ §YWookie Slaves§!"
+ tr_sentient_property_5.tooltip_hutt: "Acquire §G400§! £pop_cat_slave£ §YTwilek Slaves§!"
+ tr_sentient_property_5.tooltip_zygerrian: "Acquire §G400§! £pop_cat_slave£ §YTogruta Slaves§!"
+ tr_sentient_property_5_trandoshan: "Predatory Culture"
+ tr_sentient_property_5_hutt: "Historic Exploitation"
+ tr_sentient_property_5_zygerrian: "Zygerrian Connections"
+ tr_sentient_property_finish: "The weak shall service the strong."
+
+ # 27 June 2026
+ # Adopted from "More Traditions"; Original code by MetallicHydra/kroun
+ # Isolation
+ tradition_isolationism: "Isolationism"
+ tr_isolationism_adopt: "Isolationism Traditions"
+ tr_isolationism_finish: "Isolationism Traditions Finished"
+ tradition_isolationism_desc: "We do not want the influence of other empires to taint our perfection."
+
+ tr_isolationism_1: "Purity"
+ tr_isolationism_1_desc: "Governing Ethics Attraction: §G+100%§!\nFor each §YDiplomatic Agreement§! that isn't a §YNon-Aggression Pact§!:\n    Governing Ethics Attraction: §R-10%§!"
+ #Gain 100% §YGovernment Ethics Attraction§!, reduced by 10% for each §YDiplomatic Agreement§! except for §YNon-Agression Pacts§!."
+ tr_isolationism_1_delayed: "Our society should be free from outside influences that could distract us from our path to perfection."
+
+ tr_isolationism_2: "Home Advantage"
+ tr_isolationism_2_delayed: "Our fleets know our territory like the back of their various appendages."
+ 
+ tr_isolationism_3: "Introspection"
+ tr_isolationism_3_delayed: "We must focus more on ourselves instead of trying to integrate outside factors into the already-working machine that is our empire."
+
+
+ tr_isolationism_4: "No Signals"
+ tr_isolationism_4_delayed: "Our borders are silent, and could easily be confused for empty space."
+ 
+ tr_isolationism_4_gestalt: "Silence"
+ tr_isolationism_4_gestalt_delayed: "Our borders are silent, and could easily be confused for empty space."
+
+ tr_isolationism_5: "Thorns"
+ tr_isolationism_5_desc: "Enemy ships take 10 damage each day in our un-occupied systems."
+ #tr_isolationism_thorns_first_contact_desc: "Uncloaked enemy ships take 10 damage each day in our un-occupied systems."
+ tr_isolationism_5_delayed: "The enemy shall find that there's no weak links in our defense." 
+ #have taken inspiration from nature, sending a message that every being instinctively understands."
+ 
+ tr_isolationism_3_gestalt: "Introspection"
+ tr_isolationism_3_gestalt_delayed: "External inputs are to be ignored."
+
+ # 7 July 2026
+ tradition_shipyards: "Shipyards"
+ tradition_shipyards_desc: "Our shipyards produce only the best for our fleets. We spare no expense."
+ tr_shipyards_adopt: "Shipyards"
+ tr_shipyards_finish: "Shipyards Tradition Finished"
+
+ tr_shipyards_1: "Production Quotas"
+ tr_shipyards_1_delayed: "Whether at peace or at war, the assembly line always has to meet their quotas." #WIP
+ tr_shipyards_2: "Shipbuilding Infrastructure"
+ tr_shipyards_2_delayed: "Foundries and factories form the backbone of our ship production."
+ tr_shipyards_3: "Refits"
+ tr_shipyards_3_delayed: "Weapons, hulls, and shields are always well maintained and up to date." #WIP
+ tr_shipyards_4: "Retrofits"
+ tr_shipyards_4_delayed: "Our older ships deserve to be on par with our newest." #WIP
+ tr_shipyards_5: "Fully Equipped Shipyards"
+ tr_shipyards_5_delayed: "Every ship off the line comes fully armed and fueled." #WIP
+
+
+ #####################
+ # Ascension Perks   #
+ #####################
+ ap_commercial_guilds: "Commercial Focus"
+ ap_commercial_guilds_desc: "Creating a single conglomerate out of several galactic-scale corporate agricorps, retailers, arms manufacturers, and shipbuilders will ensure that our empire never has credit problems again… except for greed."
+ ap_droid_leaders: "Droid Leaders"
+ ap_droid_leaders_desc: "Unlocks §YDroid Leaders§! Droids can be built smarter, quicker, and stronger than any of our current sentient commanders. Perhaps it is time we grant them more responsibility. I have calculated that the odds of this decision backfiring are only 3,464 to 1.\nThis will lead you down the path to Droid modification."
+ ap_financial_sectors: "Financial Sectors"
+ ap_financial_sectors_desc: "Free trade is the lifeblood of any thriving civilization. By granting our merchants complete autonomy in certain sectors, their profits will trickle down to benefit us all. Hopefully."
+ ap_industrial_powerhouse: "Industrial Powerhouse"
+ ap_industrial_powerhouse_desc: "Our military-industrial complex will run fully automated, day and night, across a thousand different worlds. In order to control this galaxy, we must simply outproduce our rivals."
+ ap_media_control: "Media Control"
+ ap_media_control_desc: "Your weapons in this war are ships, blasters, and armor. My weapons in this war is words and images. Facts are flexible, and the galaxy will hear our truths even if the facts do not precisely portray them."
+ ap_mining_guilds: "Mining Guilds"
+ ap_mining_guilds_desc: "The galaxy holds limitless riches for those willing enough to take it… with the proper charters, of course. Durasteel, carbonite, kyber or anything else, the mining guilds will procure whatever we need."
+ ap_sovereign_unification: "Sovereign Unification"
+ ap_sovereign_unification_desc: "By bringing the entire galaxy under one law, one language, and the enlightened guidance of one individual, the corruption that plagued the Republic in its later years will never take root again.(Sprawl)"
+ ap_empire_decree: "Empire Decree"
+ ap_empire_decree_desc: "Under our civilization, our most cherished beliefs will be safeguarded. We will defend our ideals by force of arms. We will give no ground to our foes and will stand together against attacks from within or without. Let any enemies take heed, those who challenge our resolve will be crushed."
+ ap_understanding_galaxy: "Understanding the Galaxy"
+ ap_understanding_galaxy_desc: "Knowledge is power. Our civilization will unravel that which binds the very fabric of this universe. In time, we shall come to surpass the ancients themselves, and even the Celestials' insight will pale in comparison to our own."
+ ap_cloning: "Cloning Concept"
+ ap_cloning_desc: "Unlocks §YCloning Technologies§! An army of one man, but the right man for the job. With the same genetic structure plus a flash-learning pattern taken directly from the template, a clone should theoretically be completely identical to the original person. But despite that, they're never exactly the same. You will find that they are immensely superior to droids"
+ TRIGGER_FAIL_ap_cloning_arkanian: "$TRIGGER_FAIL$Must be the §YArkanian Dominion§!"
+ TRIGGER_FAIL_ap_cloning: "$TRIGGER_FAIL$Must have the §YGenetic Modifying§! ascension perk"
+ ap_empire_institutions: "Institutional Focus"
+ ap_empire_institutions_desc: "A strong society is built upon the foundations of strong institutions, however it can be valuable to have the flexibility to augment those institutions to meet our more immediate needs. Let us establish new policies to tap into and harness our existing institutions as we desire."
+ allow_institutions: "Unlocks Feature: §YInstitutions§!"
+ ap_weapon_production: "Weapon Production"
+ ap_weapon_production_desc: "Each of our soldiers will carry the firepower of an entire platoon. Our starships will slice through their opponents' hulls like butter. Hokey religions and ancient weapons are no match for a good blaster at your side, and we intend to have the best."
+ ap_adaptable_ai: "Adaptable AI"
+ ap_adaptable_ai_desc: "It has long been said that creative thinking is the only field where sentients can outperform droids. With dedicated research towards improving droid personality matrixes, however, this will not be the case much longer."
+ ap_hyperspace_tracking: "Hyperspace Tracking"
+ ap_hyperspace_tracking_desc: "Interdiction technology leaves our enemies with nowhere to run. Now, with hyperspace tracking technology, they will have nowhere to hide. We will have them tied to the end of a string."
+ ap_genetic_modifying: "Genetic Modifying"
+ ap_genetic_modifying_desc: "Unlocks §YGenetic Modifiying§! By directly manipulating DNA, we can produce beings far superior to their more common brethren. This advancement opens up countless possibilities in the field of genetics, although there are some who would consider it...unnatural."
+ ap_space_fortress: "Space Fortress"
+ ap_space_fortress_desc: "We shall erect a bulwark of floating fortresses across the galaxy. No enemy will dare invade our territory after witnessing the firepower of our fully armed and operational battle stations."
+ ap_starfighter_focus: "Starfighter Focus"
+ ap_starfighter_focus_desc: "Space battles are fought with capital ships, but they are won with starfighters. We must outfit our ships with cutting-edge technologies and materials to guarantee fighter superiority in any engagement."
+ ap_turret_focus: "Turret Focus"
+ ap_turret_focus_desc: "Upgrading our fleet's Turret systems will ensure total domination across the stars. Any fighter foolish enough to take on our navy will be targeted at maximum firepower and welcomed by a wall of Turbolaser fire."
+ ap_ordnance_focus: "Heavy Ordnance Focus"
+ ap_ordnance_focus_desc: "A wise man once said that a big gun doesn't make a big man. A wiser man would tell him to get an even bigger gun, load it with explosive projectiles, and then strap that gun to the side of a battlecruiser."
+ ## Mando Update ##
+ ap_mando_crusade: "Mandalorian Crusade"
+ ap_mando_crusade_desc: "Once again the Galaxy will tremble with Fear!"
+
+#### New Imperial Swaps
+
+# Imperial Discovery Tradition
+ tradition_discovery_imperial: "Imperial Research"
+ tradition_discovery_imperial_desc: "A systematic approach to exploration and scientific advancement ensures that every new discovery strengthens the Empire. Knowledge is of little value unless it can be put to practical use."
+
+ tr_discovery_imperial_adopt: "Imperial Research Traditions"
+ tr_discovery_imperial_adopt_desc: "§YUnlocks Edict:§! $edict_map_the_stars$\n§Y$MOD_SHIP_ANOMALY_RESEARCH_SPEED$§! increased by §G+20%§!."
+
+ tr_discovery_imperial_to_boldly_go: "Imperial Survey Corps"
+ tr_discovery_imperial_to_boldly_go_desc: "§Y$MOD_SHIP_SCIENCE_SURVEY_SPEED$§! increased by §G+35%§! and §Y$mod_shipclass_science_ship_disengage_mult$§! increased by §G+50%§!."
+ tr_discovery_imperial_to_boldly_go_delayed: "The frontier must be charted before it can be governed. Imperial survey vessels are equipped to rapidly explore unknown systems and return their findings for the benefit of the Empire."
+
+ tr_discovery_imperial_databank_uplinks: "Imperial Databanks"
+ tr_discovery_imperial_databank_uplinks_desc: "§YUnlocks Edict:§! $edict_research_subsidies$\n§Y$mod_station_researchers_produces_mult$§! increased by §G20%§!.\n§Y$starbase_constructions_research_produces$§! increased by §G20%§!."
+ tr_discovery_imperial_databank_uplinks_delayed: "Scientific observations from across Imperial space are compiled into centralized archives, allowing discoveries made in one region to accelerate research throughout the Empire."
+
+ tr_discovery_imperial_science_division: "Imperial Science Bureau"
+ tr_discovery_imperial_science_division_delayed: "The Empire has established dedicated scientific bureaus to coordinate research efforts, evaluate competing theories, and cultivate the next generation of Imperial scientists."
+
+ tr_discovery_imperial_polytechnic_education: "Research Academies"
+ tr_discovery_imperial_polytechnic_education_delayed: "Advanced technical education and practical experience ensure that Imperial scientists continually refine their expertise while making efficient use of available resources."
+
+ tr_discovery_imperial_faith_in_science: "Applied Innovation"
+ tr_discovery_imperial_faith_in_science_delayed: "Research achieves its greatest value when theory is translated into practical application. Imperial laboratories ensure that every breakthrough strengthens the Empire."
+
+ tr_discovery_imperial_faith_in_science_tt: "$mod_planet_researchers_amenities_produces_add$: §G+200§!\n$researcher_jobs_bonus_workforce_mult$: §G+20%§!"
+
+ tr_discovery_imperial_finish: "Imperial Research Traditions Finished"
+ tr_discovery_imperial_finish_effect: "§E$TRADITIONS_FINISH$§! Completing all $tr_discovery_imperial_adopt$ increases our §Y$MOD_COUNTRY_ALL_TECH_RESEARCH_SPEED$§! by §G+15%§!\nAscension Perks Unlocked: §G+1§!."
+
+# Imperial Domination Tradition
+ tradition_domination_imperial: "Moff Council"
+ tradition_domination_imperial_desc: "Charged with governing vast territories, Imperial Moffs must balance competing military, economic and political interests while executing the Emperor's will."
+
+ tr_domination_imperial_adopt: "Moff Council Traditions"
+
+ tr_domination_imperial_colonial_viceroys: "Sector Moffs"
+ tr_domination_imperial_colonial_viceroys_delayed: "The continuing empowerment of the Moffs and the ongoing disenfranchisement of the Imperial Senate has created new opportunities for the ambitious and well-connected."
+
+ tr_domination_imperial_imperious_architecture: "Administrative Centers"
+ tr_domination_imperial_imperious_architecture_desc: "£building£ §YCapital Buildings§! provide £housing£ §Y$MOD_PLANET_HOUSING_ADD$§! and §Y[politician.GetIcon] [politician.GetName]§! Jobs scaling with Tier.\n§YUnlocks Edict:§! $edict_extended_shifts$"
+ tr_domination_imperial_imperious_architecture_delayed: "Imperial capitals are built as monuments to the New Order, housing the vast ministries and administrative offices required to govern their populations."
+
+ tr_domination_imperial_grand_council: "Grand Moffs"
+ tr_domination_imperial_grand_council_desc: "§Y$MOD_COUNCILOR_EXP_GAIN$§! increased by §G+20%§! and §YEdict Fund§! increased by §G+100§!."
+ tr_domination_imperial_grand_council_delayed: "The most powerful and accomplished Moffs are entrusted with authority extending beyond the boundaries of any single sector. Their experience ensures that Imperial directives are carried out swiftly and decisively."
+
+ tr_domination_imperial_judgment_corps: "Imperial Security Bureau"
+ tr_domination_imperial_judgment_corps_desc: "§YUnlocks Edict:§! $edict_enhanced_surveillance$"
+ tr_domination_imperial_judgment_corps_delayed: "Disloyalty rarely announces itself openly. By coordinating surveillance, investigation, and enforcement, the Imperial Security Bureau can identify threats to the New Order before they are allowed to spread."
+
+ tr_domination_imperial_workplace_motivators: "Imperial Assimilation"
+ tr_domination_imperial_workplace_motivators_desc: "Unlocks Agenda: §Y$council_agenda_agenda_swnd_moff_council_name$§!"
+ tr_domination_imperial_workplace_motivators_delayed: "Accepting Imperial norms has many advantages, including tighter integration into the galactic economy, access to Imperial technology, and protection from pirates and raiders. Only a fool would consider resisting. Only traitors do."
+
+ tr_domination_imperial_finish: "Moff Council Traditions Finished"
+ tr_domination_imperial_finish_desc: "§Y$MOD_EMPIRE_SIZE_POPS_MULT$§! reduced by §G-10%§!.\nAscension Perks Unlocked: §G+1§!"
+ tr_domination_imperial_finish_effect: "§E$TRADITIONS_FINISH$§! §Y$MOD_EMPIRE_SIZE_POPS_MULT$§! reduced by §G-10%§! and Ascension Perks Unlocked: §G+1§!"
+
+# Imperial Subterfuge Tradition
+
+# Imperial COMPNOR Tradition
+ tradition_subterfuge_imperial: "COMPNOR"
+ tradition_subterfuge_imperial_desc: "The Commission for the Preservation of the New Order safeguards the Empire through intelligence, surveillance, propaganda, and the suppression of all threats to Imperial authority."
+
+ tr_subterfuge_imperial_adopt: "COMPNOR Traditions"
+ tr_subterfuge_imperial_adopt_desc: "§YSubterfuge§!-related technologies appear at §Y5§! times the normal rate."
+
+ tr_subterfuge_imperial_information_security: "CompForce"
+ tr_subterfuge_imperial_information_security_delayed: "Embedded throughout the Imperial military, CompForce personnel serve as political officers and guardians of the New Order. Their vigilance safeguards operational security, and ensures unwavering loyalty to the Emperor."
+
+ tr_subterfuge_imperial_nda: "Information Control"
+ tr_subterfuge_imperial_nda_delayed: "Sensitive information must be carefully compartmentalized and restricted to those with the proper authorization. Surveillance, censorship, and internal investigations ensure that Imperial secrets remain secure."
+
+ tr_subterfuge_imperial_operational_security: "Ubiqtorate"
+ tr_subterfuge_imperial_operational_security_delayed: "By coordinating the Empire's intelligence agencies under a central authority, the Ubiqtorate will create a government apparatus that is greater than the sum of its parts."
+
+ tr_subterfuge_imperial_double_agents: "Coalition for Progress"
+ tr_subterfuge_imperial_double_agents_effect: "Whenever a hostile §YOperation§! targeting us fails, we gain §Y10§! Intel on the spying empire."
+ tr_subterfuge_imperial_double_agents_delayed: "\"First we show people the face of chaos. The pirates, the raiders, the mobsters and the monsters... some are real, but most we invent--anything to make the dumb natives beg for a garrison to save them\" - Pitina Mar-Mas Voor, Chairwoman of the Coalition for Progress."
+
+ tr_subterfuge_imperial_shadow_recruits: "Confidential Informants"
+ tr_subterfuge_imperial_shadow_recruits_delayed: "An extensive network of informants and collaborators continuously reports on suspicious activity, providing COMPNOR with the intelligence needed to build and sustain covert operations."
+
+ tr_subterfuge_imperial_finish: "COMPNOR Traditions Finished"
+ tr_subterfuge_imperial_finish_effect: "Successful §YOperations§! refund §G50%§! of their Infiltration Level Cost.\n§YUnlocks Edict:§! $edict_empire_influence_campaign$"
+ tr_subterfuge_imperial_finish_desc: "$tr_subterfuge_imperial_finish_effect$\n$TRADITIONS_FINISH_AP$"
+
+ tr_subterfuge_imperial_cloaking_finish: "$tr_subterfuge_imperial_finish$"
+ tr_subterfuge_imperial_cloaking_finish_desc: "$tr_subterfuge_imperial_finish_effect$\n$MOD_SHIP_CLOAKING_STRENGTH_ADD$: §G+1§!\n$TRADITIONS_FINISH_AP$"
+ tr_subterfuge_imperial_cloaking_finish_shroud_desc: "$tr_subterfuge_imperial_finish_effect$\n$MOD_SHIP_CLOAKING_STRENGTH_ADD$: §G+1§!\nGain access to ['concept_proxy_wars']\n$TRADITIONS_FINISH_AP$"
+ tr_subterfuge_imperial_finish_shroud_desc: "$tr_subterfuge_imperial_finish_effect$\nGain access to ['concept_proxy_wars']\n$TRADITIONS_FINISH_AP$"

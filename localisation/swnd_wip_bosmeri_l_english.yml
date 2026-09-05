@@ -1,0 +1,145 @@
+﻿l_english:
+  ## 17 May 2024 ##
+ ring_world_2_intermediate_MEGASTRUCTURE_DETAILS: ""
+ ring_world_3_intermediate_MEGASTRUCTURE_DETAILS: ""
+
+ ## 17 May 2024 ##
+ ring_world_2_intermediate_MEGASTRUCTURE_DETAILS: ""
+ ring_world_3_intermediate_MEGASTRUCTURE_DETAILS: ""
+
+ ## 21 May 2024 ##
+ election_weight.alien: "Non-[Owner.Species.GetName]"
+
+ ## 9 June 2024 ##
+ trade_conversion_everything_name: "Competitive Advantage"
+
+ ## 25 June 2024 ##
+ NAME_event_CSA_Keldabe: "Keldabe"
+ NAME_event_CSA_Aggressor_Destroyer: "Aggressor"
+ NAME_event_CSA_Kiltirin_Frigate: "Kiltirin"
+ NAME_event_CSA_Vengeance_Frigate: "Vengeance"
+ NAME_event_CSA_Kyramud_Heavy_Cruiser: "Kyramud"
+ NAME_event_CSA_Lictor_Heavy_Cruiser: "Lictor"
+ NAME_event_CSA_Centurion_Star_Destroyer: "Centurion"
+ NAME_event_CSA_Kandosii_Destroyer: "Kandosii Destroyer"
+
+ ## 17 September 2024 ##
+ ap_become_the_crisis: "The New Order"
+ ap_become_the_crisis_desc: "In order to ensure the security and continuing stability, the Republic will be reorganized into the first Galactic Empire! For a safe and secure society!"
+ CRISIS_LEVELS_DESC: "To advance through the Galactic New Order levels, complete Menace Objectives and research the Galactic New Order Special Projects in the Situation Log"
+ crisis_new_order_level_1: "New Order"
+ crisis_new_order_level_2: "Preparations" 
+ crisis_new_order_level_3: "Dark Force Rising"
+ crisis_new_order_level_4: "Galactic Threat" 
+ crisis_new_order_level_5: "Armed and Operational"
+ crisis_new_order_level_1_desc: "New Order Level 1"
+ crisis_new_order_level_2_desc: "New Order Level 2"
+ crisis_new_order_level_3_desc: "New Order Level 3"
+ crisis_new_order_level_4_desc: "New Order Level 4"
+ crisis_new_order_level_5_desc: "New Order Level 5"
+
+ crisis_crusade_level_1: "The Crusade"
+ crisis_crusade_level_2: "New Age"
+ crisis_crusade_level_3: "Prospecting"
+ crisis_crusade_level_4: "Final Preparations"
+ crisis_crusade_level_5: "Might of Mandalore"
+ crisis_crusade_level_1_desc: "Crusade Level 1"
+ crisis_crusade_level_2_desc: "Crusade Level 2"
+ crisis_crusade_level_3_desc: "Crusade Level 3"
+ crisis_crusade_level_4_desc: "Crusade Level 4"
+ crisis_crusade_level_5_desc: "Crusade Level 5"
+
+ ## 19 September 2024 ##
+ huge_decreased_relations: "Huge decreased relations"
+
+ ## 13 October 2024 ##
+ mod_planet_jobs_bacta_produces_mult: "£bacta£ $bacta$ from £job£ Jobs"
+
+ ## 5 November 2024 ##
+ pm_improved_law_enforcement: "Improved Enforcement"
+ pm_improved_law_enforcement_desc: "Law enforcement has redoubled their efforts to maintain order and stability."
+ 
+ ## 17 November 2024 ##
+ swnd_cloud_city_tt: "wip"
+ swnd_asteroid_base_tt: "wip"
+
+ ## 28 November 2024 ##
+ ## Updated Clan land grant/strip locs ##
+ swnd_mandalorian_clans.101.system_choice_1: "Grant [system_choice_1.GetName]."
+ swnd_mandalorian_clans.101.system_choice_2: "Grant [system_choice_2.GetName]."
+ swnd_mandalorian_clans.101.system_choice_3: "Grant [system_choice_3.GetName]."
+ swnd_mandalorian_clans.101.system_choice_4: "Grant [system_choice_4.GetName]."
+ swnd_mandalorian_clans.101.system_choice_5: "Grant [system_choice_5.GetName]."
+ swnd_mandalorian_clans.101.system_choice_6: "Grant [system_choice_6.GetName]."
+ swnd_mandalorian_clans.101.system_choice_7: "Grant [system_choice_7.GetName]."
+ swnd_mandalorian_clans.101.system_choice_8: "Grant [system_choice_8.GetName]."
+ swnd_mandalorian_clans.101.system_choice_9: "Grant [system_choice_9.GetName]."
+ swnd_mandalorian_clans.101.system_choice_10: "Grant [system_choice_10.GetName]."
+
+ swnd_mandalorian_clans.102.system_choice_1: "Reclaim [system_choice_1.GetName]."
+ swnd_mandalorian_clans.102.system_choice_2: "Reclaim [system_choice_2.GetName]."
+ swnd_mandalorian_clans.102.system_choice_3: "Reclaim [system_choice_3.GetName]."
+ swnd_mandalorian_clans.102.system_choice_4: "Reclaim [system_choice_4.GetName]."
+ swnd_mandalorian_clans.102.system_choice_5: "Reclaim [system_choice_5.GetName]."
+ swnd_mandalorian_clans.102.system_choice_6: "Reclaim [system_choice_6.GetName]."
+ swnd_mandalorian_clans.102.system_choice_7: "Reclaim [system_choice_7.GetName]."
+ swnd_mandalorian_clans.102.system_choice_8: "Reclaim [system_choice_8.GetName]."
+ swnd_mandalorian_clans.102.system_choice_9: "Reclaim [system_choice_9.GetName]."
+ swnd_mandalorian_clans.102.system_choice_10: "Reclaim [system_choice_10.GetName]."
+
+ ## 16 December 2024 ##
+ mod_pop_ethic_fanatic_authoritarian_attraction_mult: "Fanatic Authoritarian Ethics Attraction"
+ mod_pop_ethic_fanatic_xenophobe_attraction_mult: "Fanatic Xenophobe Ethics Attraction"
+ mod_pop_ethic_fanatic_militarist_attraction_mult: "Fanatic Militarist Ethics Attraction"
+ mod_leaders_unity_upkeep_mult: "Leader Unity Upkeep"
+ mod_operations_time_cost_mult: "Operation Completion Time"
+ ## 18 December 2024 ##
+ crusade_crisis_objective_progress: "We have gained £menace£ $AMOUNT$ from this Crisis Objective."
+ new_order_crisis_objective_progress: "We have gained £menace£ $AMOUNT$ from this Crisis Objective."
+ ## 7 January 2025 ##
+ war_goal_wg_clan_feud: "Clan Feud"
+ war_goal_wg_clan_feud_desc: "Mandalorian clans fight between each other on the basis of honor."
+
+ ## 11 May 2025 ##
+ job_culture_worker_effect_desc: "wip"
+
+ ### 29 May 2025 ###
+ mod_planet_technician_minerals_produces_add: "wip"
+ tr_empire_research_academy_tt: "£scientist£ Scientist experience gain +§G+0.10§!\n£scientist£ Scientist cost §G+-0.10§!\nCountry £scientist£ Scientist cap §G+1§!"
+ tr_empire_compnor_security_bureau_tt: "$MOD_INTEL_ENCRYPTION_ADD$ §G+1§!\n$job_enforcer_plural$ §G+1§! £unity£ $unity$."
+
+ # 20 August 2025 ##
+ mod_district_moisture_max_add: "Max Moisture Farming District"
+ mod_district_moisture_max_add: "Max Moisture Farming District"
+ 
+ ## 18 October 2025 ##
+ situation_swnd_partisans: "The Partisans"
+ situation_swnd_partisans_type: "The Partisans"
+ situation_swnd_partisans_monthly_change_tooltip: "REPLACE_ME"
+ situation_swnd_partisans_fail_effect: "REPLACE_ME"
+ situation_swnd_partisans_desc_complete_effect: "REPLACE_ME"
+ approach_swnd_partisans_a: "Appeal to Saw"
+ approach_swnd_partisans_b: "Condem the Partisans"
+ approach_swnd_do_nothing: "Do Nothing"
+ approach_swnd_partisans_c_on_select: "REPLACE_ME"
+ approach_swnd_partisans_b_on_select: "REPLACE_ME"
+ approach_swnd_partisans_a_on_select: "REPLACE_ME"
+
+ mod_shipsize_defence_satelite_hull_mult: "Defense Satelite Hull Multiplier"
+
+### ignore this section, its stuff I might reuse later ###
+#Early opposition in the senate led to sixty-three senators being arrested by  
+#Every session starts the same way with a seemingly mindless repetition of an oath to peace and bounty throughout the Empire. The oathkeeper's call and the senators' response. Every session ends with something being chipped away at from the foundation of the Republic. Increased military spending, the introduction of a new currency, the disregard for the rights and lives of non-Humans. 
+#Principled Dissension
+#The wealth of House Organa is for more than just outward appearances. Through the charitable efforts of Bail Organa, Alderaan proves itself as a key player in galactic aid and relief efforts. Even as the Imperial Senate chips away at the freedoms throughout the galaxy, Bail continues his effort to provide help to those in need. His actions have even rubbed off on his daughter, Leia.
+#Sometime after the mission, Organa made a complaint to Moff Stattata of the Lothal sector. Following the complaint compensation was paid by the Empire to the Royal House of Alderaan for reimbursement for the "stolen" ships and cargo. The total value of the claim was 2,242,500 credits.
+
+ #23 April 2026
+ #swnd_names_l
+ #swnd_country_l
+ #species_names_l_english
+
+ # 7 July 2026
+
+ # Tradition Council Agenda
+
